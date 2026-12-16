@@ -35,6 +35,21 @@ GFIO.RAIDS = {
 		difficulty = 1,
 		shortName = "UKI (NHC)"
 	},
+	[1963] = {
+		id = 17174, -- The Worldcore
+		difficulty = 3,
+		shortName = "WORL (M)"
+	},
+	[1962] = {
+		id = 17174, -- The Worldcore
+		difficulty = 2,
+		shortName = "WORL (HC)"
+	},
+	[1961] = {
+		id = 17174, -- The Worldcore
+		difficulty = 1,
+		shortName = "WORL (NHC)"
+	},
 	[1957] = {
 		id = 16915, -- The Venomous Abyss
 		difficulty = 3,
@@ -1536,6 +1551,9 @@ GFIO.DUNGEONS = {
 GFIO.ACTIVITY_ORDER = {
 
 	-- BEGIN AUTO-GENERATED (raider.io + wago.tools) --
+	[1963] = 12730, -- The Worldcore mythic
+	[1962] = 12720, -- The Worldcore heroic
+	[1961] = 12710, -- The Worldcore normal
 	[1977] = 12630, -- The Unbinding of Kith'ix mythic
 	[1976] = 12620, -- The Unbinding of Kith'ix heroic
 	[1975] = 12610, -- The Unbinding of Kith'ix normal
