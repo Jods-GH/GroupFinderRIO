@@ -5,6 +5,21 @@ local _, GFIO  = ...
 GFIO.RAIDS = {
 
 	-- BEGIN AUTO-GENERATED (raider.io + wago.tools) --
+	[2052] = {
+		id = 17305, -- The Gearhold
+		difficulty = 3,
+		shortName = "GEAR (M)"
+	},
+	[2051] = {
+		id = 17305, -- The Gearhold
+		difficulty = 2,
+		shortName = "GEAR (HC)"
+	},
+	[2050] = {
+		id = 17305, -- The Gearhold
+		difficulty = 1,
+		shortName = "GEAR (NHC)"
+	},
 	[2005] = {
 		id = 16671, -- The Tidebound Grotto
 		difficulty = 3,
@@ -1551,6 +1566,9 @@ GFIO.DUNGEONS = {
 GFIO.ACTIVITY_ORDER = {
 
 	-- BEGIN AUTO-GENERATED (raider.io + wago.tools) --
+	[2052] = 12830, -- The Gearhold mythic
+	[2051] = 12820, -- The Gearhold heroic
+	[2050] = 12810, -- The Gearhold normal
 	[1963] = 12730, -- The Worldcore mythic
 	[1962] = 12720, -- The Worldcore heroic
 	[1961] = 12710, -- The Worldcore normal
