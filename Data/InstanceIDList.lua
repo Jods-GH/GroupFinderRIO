@@ -248,6 +248,31 @@ GFIO.RAIDS = {
 GFIO.DUNGEONS = {
 
 	-- BEGIN AUTO-GENERATED (raider.io + wago.tools) --
+	[2049] = {
+		id = 5088, -- The Stonecore
+		difficulty = 3,
+		shortName = "SC (M)"
+	},
+	[2048] = {
+		id = 17204, -- Thraegar's Stand
+		difficulty = 4,
+		shortName = "TS (M+)"
+	},
+	[2047] = {
+		id = 17204, -- Thraegar's Stand
+		difficulty = 3,
+		shortName = "TS (M)"
+	},
+	[2046] = {
+		id = 17204, -- Thraegar's Stand
+		difficulty = 2,
+		shortName = "TS (HC)"
+	},
+	[2045] = {
+		id = 17204, -- Thraegar's Stand
+		difficulty = 1,
+		shortName = "TS (NHC)"
+	},
 	[1952] = {
 		id = 16368, -- Den of Nalorakk
 		difficulty = 4,
@@ -477,6 +502,11 @@ GFIO.DUNGEONS = {
 		id = 16104, -- Eco-Dome Al'dani
 		difficulty = 1,
 		shortName = "EDA (NHC)"
+	},
+	[1702] = {
+		id = 5088, -- The Stonecore
+		difficulty = 4,
+		shortName = "SC (M+)"
 	},
 	[1701] = {
 		id = 16359, -- The Blinding Vale
@@ -883,6 +913,31 @@ GFIO.DUNGEONS = {
 		difficulty = 1,
 		shortName = "DFC (NHC)"
 	},
+	[1194] = {
+		id = 13968, -- Uldaman: Legacy of Tyr
+		difficulty = 1,
+		shortName = "ULD (NHC)"
+	},
+	[1188] = {
+		id = 13968, -- Uldaman: Legacy of Tyr
+		difficulty = 4,
+		shortName = "ULD (M+)"
+	},
+	[1187] = {
+		id = 13968, -- Uldaman: Legacy of Tyr
+		difficulty = 3,
+		shortName = "ULD (M)"
+	},
+	[1186] = {
+		id = 13968, -- Uldaman: Legacy of Tyr
+		difficulty = 2,
+		shortName = "ULD (HC)"
+	},
+	[1185] = {
+		id = 13968, -- Uldaman: Legacy of Tyr
+		difficulty = 1,
+		shortName = "ULD (NHC)"
+	},
 	[1176] = {
 		id = 14063, -- Ruby Life Pools
 		difficulty = 4,
@@ -988,6 +1043,26 @@ GFIO.DUNGEONS = {
 		difficulty = 1,
 		shortName = "NW (NHC)"
 	},
+	[707] = {
+		id = 12842, -- Sanguine Depths
+		difficulty = 2,
+		shortName = "SD (HC)"
+	},
+	[706] = {
+		id = 12842, -- Sanguine Depths
+		difficulty = 3,
+		shortName = "SD (M)"
+	},
+	[705] = {
+		id = 12842, -- Sanguine Depths
+		difficulty = 4,
+		shortName = "SD (M+)"
+	},
+	[704] = {
+		id = 12842, -- Sanguine Depths
+		difficulty = 1,
+		shortName = "SD (NHC)"
+	},
 	[703] = {
 		id = 13334, -- Mists of Tirna Scithe
 		difficulty = 4,
@@ -1083,10 +1158,20 @@ GFIO.DUNGEONS = {
 		difficulty = 3,
 		shortName = "TOS (M)"
 	},
+	[644] = {
+		id = 9391, -- The Underrot
+		difficulty = 3,
+		shortName = "UNDR (M)"
+	},
 	[542] = {
 		id = 9527, -- Temple of Sethraliss
 		difficulty = 1,
 		shortName = "TOS (NHC)"
+	},
+	[541] = {
+		id = 9391, -- The Underrot
+		difficulty = 1,
+		shortName = "UNDR (NHC)"
 	},
 	[540] = {
 		id = 8064, -- The MOTHERLODE!!
@@ -1147,6 +1232,21 @@ GFIO.DUNGEONS = {
 		id = 8064, -- The MOTHERLODE!!
 		difficulty = 1,
 		shortName = "ML (NHC)"
+	},
+	[508] = {
+		id = 9391, -- The Underrot
+		difficulty = 2,
+		shortName = "UNDR (HC)"
+	},
+	[507] = {
+		id = 9391, -- The Underrot
+		difficulty = 4,
+		shortName = "UNDR (M+)"
+	},
+	[506] = {
+		id = 9391, -- The Underrot
+		difficulty = 1,
+		shortName = "UNDR (NHC)"
 	},
 	[505] = {
 		id = 9527, -- Temple of Sethraliss
@@ -1403,15 +1503,35 @@ GFIO.DUNGEONS = {
 		difficulty = 3,
 		shortName = "SR (M)"
 	},
+	[402] = {
+		id = 6951, -- Iron Docks
+		difficulty = 3,
+		shortName = "ID (M)"
+	},
 	[182] = {
 		id = 6988, -- Skyreach
 		difficulty = 4,
 		shortName = "SR (M+)"
 	},
+	[180] = {
+		id = 6951, -- Iron Docks
+		difficulty = 4,
+		shortName = "ID (M+)"
+	},
 	[143] = {
 		id = 4950, -- Grim Batol
 		difficulty = 2,
 		shortName = "GB (HC)"
+	},
+	[141] = {
+		id = 5088, -- The Stonecore
+		difficulty = 2,
+		shortName = "SC (HC)"
+	},
+	[137] = {
+		id = 5088, -- The Stonecore
+		difficulty = 1,
+		shortName = "SC (NHC)"
 	},
 	[135] = {
 		id = 4950, -- Grim Batol
@@ -1433,34 +1553,24 @@ GFIO.DUNGEONS = {
 		difficulty = 2,
 		shortName = "SR (HC)"
 	},
+	[30] = {
+		id = 6951, -- Iron Docks
+		difficulty = 2,
+		shortName = "ID (HC)"
+	},
 	[24] = {
 		id = 6988, -- Skyreach
 		difficulty = 1,
 		shortName = "SR (NHC)"
 	},
+	[22] = {
+		id = 6951, -- Iron Docks
+		difficulty = 1,
+		shortName = "ID (NHC)"
+	},
 	-- END AUTO-GENERATED --
 
 	-- Legacy / manually maintained (older expansions) --
-	[1188] = {
-		id = 14032, -- Uldaman
-		difficulty = 4,
-		shortName = "ULD (M+)"
-	},
-	[1187] = {
-		id = 14032, -- Uldaman
-		difficulty = 3,
-		shortName = "ULD (M)"
-	},
-	[1186] = {
-		id = 14032, -- Uldaman
-		difficulty = 2,
-		shortName = "ULD (HC)"
-	},
-	[1185] = {
-		id = 14032, -- Uldaman
-		difficulty = 1,
-		shortName = "ULD (NHC)"
-	},
 	[1184] = {
 		id = 13968, -- Nokhud
 		difficulty = 4,
